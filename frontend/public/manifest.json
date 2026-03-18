@@ -1,0 +1,16 @@
+{
+  "short_name": "KoboMaster",
+  "name": "KoboMaster — Humanitarian Data Toolkit",
+  "description": "KoboAudit, FieldSync, and KoboDesk in one platform",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1A2332",
+  "background_color": "#F4F6F8",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}

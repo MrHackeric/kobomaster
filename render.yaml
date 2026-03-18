@@ -1,0 +1,39 @@
+# render.yaml — Deploy KoboMaster to Render.com (free tier)
+# Steps:
+#   1. Push this repo to GitHub: gh repo create MrHackeric/kobomaster --public --source=. --push
+#   2. Go to render.com → New → Blueprint → connect the repo
+#   3. Render reads this file and deploys both services automatically
+#   4. (Optional) set KOBO_TOKEN in the backend env for a server-side default token
+#   5. Users can also connect their own account via the UI — no server config needed
+
+services:
+
+  # ── Backend: FastAPI ──────────────────────────────────────────────────────
+  - type: web
+    name: kobomaster-api
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: KOBO_TOKEN
+        sync: false          # Optional — users can connect via the UI instead
+      - key: KOBO_API_URL
+        value: https://kf.kobotoolbox.org/api/v2
+
+  # ── Frontend: React → Static site ─────────────────────────────────────────
+  - type: web
+    name: kobomaster-frontend
+    env: static
+    region: oregon
+    plan: free
+    buildCommand: cd frontend && npm install && npm run build
+    staticPublishPath: frontend/build
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+    envVars:
+      - key: REACT_APP_API_URL
+        value: https://kobomaster-api.onrender.com  # Update to your backend URL
