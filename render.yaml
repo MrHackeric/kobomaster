@@ -1,10 +1,6 @@
-# render.yaml — Deploy KoboMaster to Render.com (free tier)
-# Steps:
-#   1. Push this repo to GitHub: gh repo create MrHackeric/kobomaster --public --source=. --push
-#   2. Go to render.com → New → Blueprint → connect the repo
-#   3. Render reads this file and deploys both services automatically
-#   4. (Optional) set KOBO_TOKEN in the backend env for a server-side default token
-#   5. Users can also connect their own account via the UI — no server config needed
+#   Go to render.com → New → Blueprint → connect the repo
+#   Render reads this file and deploys both services automatically
+#   (Optional) set KOBO_TOKEN in the backend env for a server-side default token
 
 services:
 

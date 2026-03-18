@@ -3,7 +3,7 @@
 ## 1. Start the backend
 
 ```bash
-cd backend
+cd backendu
 python -m venv venv
 source venv/bin/activate      # Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -37,9 +37,6 @@ npm start
 5. KoboMaster verifies your token and discovers all your forms automatically
 6. The sidebar pill turns green with your username ✓
 
-> **No Asset UID needed.** The `#/forms/abc123/landing` URL in your browser
-> is the web interface — not the API. KoboMaster handles the API automatically.
-
 ---
 
 ## 4. Using each tool
@@ -63,14 +60,3 @@ npm start
 
 ### 📖 Docs & API
 - Full guide + interactive API reference built into the app
-
----
-
-## 5. Deploy (Render.com free tier)
-
-```bash
-git init && git add . && git commit -m "Initial commit"
-gh repo create MrHackeric/kobomaster --public --source=. --push
-```
-
-Then: render.com → **New** → **Blueprint** → connect the repo → deploy.
