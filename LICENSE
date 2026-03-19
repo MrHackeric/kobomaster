@@ -1,0 +1,63 @@
+KOBOMASTER PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 Mr. Hackeric. All rights reserved.
+
+DEFINITIONS
+
+"Software" means KoboMaster and all associated source code, documentation,
+assets, and configuration files contained in this repository.
+
+"Owner" means Mr. Hackeric, the original author and copyright holder.
+
+"User" means any individual or organisation that accesses, installs, or uses
+the Software.
+
+GRANT OF RIGHTS
+
+The Owner grants Users a limited, non-exclusive, non-transferable,
+non-sublicensable right to:
+
+  1. Run the Software for personal, educational, or internal organisational use.
+  2. Study the source code for learning and research purposes.
+  3. Deploy the Software on infrastructure controlled by the User for
+     non-commercial humanitarian, academic, or personal use.
+
+RESTRICTIONS
+
+Users may not, without prior written permission from the Owner:
+
+  1. Redistribute, sell, sublicense, or transfer the Software or any
+     derivative work to any third party.
+  2. Use the Software, or any substantial part of it, as the basis of a
+     commercial product or paid service.
+  3. Remove or alter any copyright notices, attribution statements, or
+     this license from any copy of the Software.
+  4. Represent the Software as their own original work.
+  5. Use the name "KoboMaster", the project branding, or the Owner's name
+     to endorse or promote products derived from this Software without
+     specific prior written permission.
+
+HUMANITARIAN USE CLAUSE
+
+Humanitarian and non-profit organisations (including but not limited to NGOs,
+UN agencies, and relief organisations) are granted permission to deploy and
+use the Software internally at no cost, provided they:
+
+  1. Retain all copyright notices and attribution.
+  2. Do not redistribute the Software to third parties.
+  3. Do not use the Software as part of a commercial offering.
+
+ATTRIBUTION
+
+Any publication, presentation, report, or other public work that references
+or builds upon this Software must include the following attribution:
+
+  "KoboMaster by Mr. Hackeric (github.com/MrHackeric/kobomaster)"
+
+NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL
+THE OWNER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM
+THE USE OF THE SOFTWARE.
