@@ -11,8 +11,7 @@ node_modules/
 frontend/build/
 .env.local
 .env.production
-build/
-dist/
+.env.example
 
 # OS
 .DS_Store
